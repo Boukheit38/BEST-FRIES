@@ -5,282 +5,167 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>BEST-FRIES | Webuye</title>
-
-<meta name="description" content="Visit BEST-FRIES in Webuye, opposite Catholic Church. Enjoy delicious fries, snacks, sausages, samosas, kebabs and refreshing drinks.">
+<meta name="description" content="Visit BEST-FRIES in Webuye, opposite Catholic Church. Enjoy delicious fries and snacks.">
 
 <style>
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  scroll-behavior: smooth;
+  font-family: Arial, sans-serif;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #fffaf0;
-  color: #222;
-}
-
-/* HEADER */
-
-header {
-  background: #101010;
+  background: #111;
   color: white;
-  padding: 18px 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-}
-
-.logo {
-  color: #ffcc00;
-  font-size: 29px;
-  font-weight: bold;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 10px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: #ffcc00;
-}
-
-/* MAIN HERO DISPLAY */
-
-.hero {
-  height: 580px;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: white;
-}
-
-.hero > img {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  inset: 0;
-  filter: brightness(0.48);
-}
-
-.hero-content {
-  position: relative;
-  z-index: 2;
-  padding: 20px;
-}
-
-.hero h1 {
-  font-size: 55px;
-  color: #ffcc00;
-  margin-bottom: 15px;
-}
-
-.hero p {
-  font-size: 21px;
-  margin-bottom: 25px;
-}
-
-.btn {
-  display: inline-block;
-  background: #e63900;
-  color: white;
-  padding: 15px 30px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-.btn:hover {
-  background: #ffcc00;
-  color: #111;
-}
-
-/* PHOTO SLIDESHOW */
-
-.slideshow {
-  padding: 55px 20px;
-  text-align: center;
-  background: white;
-}
-
-.slideshow h2,
-section h2 {
-  color: #e63900;
-  margin-bottom: 20px;
-}
-
-.slider {
-  max-width: 950px;
-  height: 450px;
-  margin: 30px auto 0;
-  position: relative;
-  overflow: hidden;
-  border-radius: 18px;
-  box-shadow: 0 5px 20px #bbb;
-  background: #222;
-}
-
-.slide {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  inset: 0;
-  opacity: 0;
-  transition: opacity 1.2s ease;
-}
-
-.slide.active {
-  opacity: 1;
-}
-
-/* SECTIONS */
-
-section {
-  padding: 55px 7%;
-  text-align: center;
-}
-
-/* MENU */
-
-.menu {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 22px;
-}
-
-.item {
-  background: white;
-  width: 260px;
-  padding: 30px 20px;
-  border-radius: 15px;
-  box-shadow: 0 3px 15px #ddd;
-  transition: transform 0.3s;
-}
-
-.item:hover {
-  transform: translateY(-7px);
-}
-
-.item h3 {
-  margin-bottom: 12px;
-  color: #222;
-  font-size: 21px;
-}
-
-.item p {
   line-height: 1.6;
 }
 
-/* ABOUT */
+header {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #ffcc00;
+}
+
+header h1 {
+  color: #ffcc00;
+  font-size: 34px;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #fff;
+}
+
+.hero {
+  text-align: center;
+  padding: 25px 15px;
+  background: #181818;
+}
+
+.hero h2 {
+  color: #ffcc00;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 18px;
+}
+
+.hero > img {
+  width: 100%;
+  max-width: 850px;
+  height: 350px;
+  object-fit: contain;
+  background: #222;
+  border-radius: 12px;
+  filter: brightness(0.48);
+}
+
+.order-btn {
+  display: inline-block;
+  background: #ffcc00;
+  color: #000;
+  padding: 12px 25px;
+  margin-top: 18px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+section {
+  padding: 35px 18px;
+  text-align: center;
+}
+
+section h2 {
+  color: #ffcc00;
+  margin-bottom: 20px;
+}
+
+.slideshow {
+  max-width: 850px;
+  margin: auto;
+  background: #222;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  background: #222;
+}
+
+.slide.active {
+  display: block;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.menu-item {
+  background: #222;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #444;
+}
+
+.menu-item h3 {
+  color: #ffcc00;
+  margin-bottom: 8px;
+}
 
 .about {
-  background: #171717;
-  color: white;
-}
-
-.about h2 {
-  color: #ffcc00;
-}
-
-.about p {
-  max-width: 750px;
-  margin: auto;
-  line-height: 1.9;
-  font-size: 18px;
-}
-
-/* CONTACT */
-
-.contact {
-  background: #fff0d0;
+  background: #181818;
 }
 
 .contact p {
-  margin: 14px;
-  font-size: 17px;
+  margin: 8px 0;
 }
-
-/* FOOTER */
 
 footer {
-  background: #101010;
-  color: white;
-  padding: 30px 15px;
+  background: #000;
+  padding: 20px;
   text-align: center;
-  line-height: 1.9;
+  border-top: 3px solid #ffcc00;
+  color: #ccc;
 }
-
-footer span {
-  color: #ffcc00;
-}
-
-/* WHATSAPP FLOATING BUTTON */
 
 .whatsapp {
   position: fixed;
-  bottom: 22px;
-  right: 20px;
-  z-index: 100;
+  bottom: 20px;
+  right: 15px;
   background: #25D366;
   color: white;
-  padding: 15px 20px;
-  border-radius: 35px;
+  padding: 13px 18px;
+  border-radius: 30px;
   text-decoration: none;
   font-weight: bold;
-  box-shadow: 0 3px 12px #777;
+  z-index: 10;
 }
 
-/* MOBILE RESPONSIVENESS */
-
-@media(max-width: 600px) {
-
-  header {
-    justify-content: center;
-    gap: 15px;
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 27px;
   }
 
-  nav {
-    text-align: center;
+  .hero h2 {
+    font-size: 24px;
   }
 
-  nav a {
-    display: inline-block;
-    font-size: 14px;
-    margin: 7px;
-  }
-
-  .hero {
-    height: 450px;
-  }
-
-  .hero h1 {
-    font-size: 35px;
-  }
-
-  .hero p {
-    font-size: 17px;
-  }
-
-  .slider {
-    height: 280px;
-  }
-
-  .item {
-    width: 100%;
-    max-width: 320px;
+  .hero > img,
+  .slide {
+    height: 250px;
   }
 }
 </style>
@@ -288,210 +173,122 @@ footer span {
 
 <body>
 
-<!-- HEADER -->
-
 <header>
-
-  <div class="logo">🍟 BEST-FRIES</div>
-
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#menu">Menu</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
+  <h1>BEST-FRIES</h1>
+  <p>Fresh • Crispy • Delicious</p>
 </header>
 
-<!-- MAIN DISPLAY PHOTO -->
+<section class="hero">
+  <h2>Welcome to BEST-FRIES</h2>
+  <p>Enjoy delicious, freshly prepared fries and snacks.</p>
 
-<div class="hero" id="home">
-
-  <img src="main.jpg" alt="BEST-FRIES restaurant exterior">
-
-  <div class="hero-content">
-
-    <h1>WELCOME TO BEST-FRIES!</h1>
-
-    <p>Freshness, Taste and Quality in Every Bite!</p>
-
-    <a href="#menu" class="btn">
-      Explore Our Menu
-    </a>
-
-  </div>
-
-</div>
-
-<!-- AUTOMATIC SLIDESHOW -->
-
-<div class="slideshow" id="gallery">
-
-  <h2>Experience BEST-FRIES</h2>
-
-  <p>Good food, great moments and excellent service.</p>
-
-  <div class="slider">
-
-    <img src="food1.jpg"
-         class="slide active"
-         alt="BEST-FRIES dining area">
-
-    <img src="food2.jpg"
-         class="slide"
-         alt="BEST-FRIES customer experience">
-
-    <img src="main.jpg"
-         class="slide"
-         alt="BEST-FRIES restaurant">
-
-  </div>
-
-</div>
-
-<!-- FOOD MENU -->
-
-<section id="menu">
-
-  <h2>Our Delicious Menu</h2>
-
-  <p>Something delicious for everyone!</p>
+  <img src="main.jpg" alt="BEST-FRIES main display">
 
   <br>
+
+  <a class="order-btn"
+     href="https://wa.me/254713122223"
+     target="_blank">
+     ORDER NOW
+  </a>
+</section>
+
+<section>
+  <h2>Our Food Gallery</h2>
+
+  <div class="slideshow">
+
+    <img class="slide active" src="food1.jpg" alt="BEST-FRIES food 1">
+    <img class="slide" src="food2.jpg" alt="BEST-FRIES food 2">
+    <img class="slide" src="food3.jpg" alt="BEST-FRIES food 3">
+    <img class="slide" src="food4.jpg" alt="BEST-FRIES food 4">
+    <img class="slide" src="food5.jpg" alt="BEST-FRIES food 5">
+    <img class="slide" src="food6.jpg" alt="BEST-FRIES food 6">
+    <img class="slide" src="food7.jpg" alt="BEST-FRIES food 7">
+    <img class="slide" src="food8.jpg" alt="BEST-FRIES food 8">
+    <img class="slide" src="food9.jpg" alt="BEST-FRIES food 9">
+    <img class="slide" src="main.jpg" alt="BEST-FRIES main food">
+
+  </div>
+</section>
+
+<section>
+  <h2>Our Menu</h2>
 
   <div class="menu">
 
-    <div class="item">
-      <h3>🍟 Fries</h3>
-      <p>Enjoy freshly prepared and delicious fries.</p>
+    <div class="menu-item">
+      <h3>Chips</h3>
+      <p>Fresh and crispy fries.</p>
     </div>
 
-    <div class="item">
-      <h3>🌭 Smokies</h3>
-      <p>Tasty smokies prepared for your enjoyment.</p>
+    <div class="menu-item">
+      <h3>Chips Masala</h3>
+      <p>Delicious fries with tasty masala flavour.</p>
     </div>
 
-    <div class="item">
-      <h3>🌭 Sausages</h3>
-      <p>Delicious sausages for every occasion.</p>
-    </div>
-
-    <div class="item">
-      <h3>🥟 Samosas</h3>
-      <p>Enjoy crispy and delicious samosas.</p>
-    </div>
-
-    <div class="item">
-      <h3>🍢 Kebabs</h3>
-      <p>Delicious kebabs made to satisfy your cravings.</p>
-    </div>
-
-    <div class="item">
-      <h3>🥤 Refreshing Drinks</h3>
-      <p>Refreshing drinks to accompany your meals.</p>
-    </div>
-
-    <div class="item">
-      <h3>🍗 Kuku</h3>
-      <p>Enjoy delicious chicken at BEST-FRIES.</p>
+    <div class="menu-item">
+      <h3>Special Fries</h3>
+      <p>Enjoy our special fries made fresh.</p>
     </div>
 
   </div>
-
 </section>
 
-<!-- ABOUT US -->
-
-<section class="about" id="about">
-
+<section class="about">
   <h2>About BEST-FRIES</h2>
 
   <p>
-    BEST-FRIES is your destination for delicious fries,
-    tasty snacks and refreshing drinks.
-
-    Located in Webuye, opposite Catholic Church,
-    we are committed to providing quality food,
-    a welcoming atmosphere and excellent customer service.
-
-    Whether you are visiting with friends, family
-    or enjoying a quick snack, BEST-FRIES is ready
-    to serve you.
+    BEST-FRIES is your place for delicious,
+    freshly prepared food and snacks.
+    Visit us in Webuye, opposite Catholic Church.
   </p>
-
 </section>
 
-<!-- CONTACT -->
+<section class="contact">
+  <h2>Contact & Orders</h2>
 
-<section class="contact" id="contact">
+  <p><strong>Location:</strong> Webuye, opposite Catholic Church</p>
+  <p><strong>Phone:</strong> 0713122223</p>
 
-  <h2>Visit BEST-FRIES Today!</h2>
-
-  <p>📍 Location: Webuye, opposite Catholic Church.</p>
-
-  <p>📞 Orders: 0713122223</p>
-
-  <p>We look forward to serving you!</p>
-
-  <br>
-
-  <a class="btn"
-     href="https://wa.me/254713122223?text=Hello%20BEST-FRIES,%20I%20would%20like%20to%20place%20an%20order.">
-
-     Order on WhatsApp
-
+  <a class="order-btn"
+     href="https://wa.me/254713122223"
+     target="_blank">
+     Chat with us on WhatsApp
   </a>
-
 </section>
-
-<!-- FOOTER -->
 
 <footer>
-
-  <h2><span>🍟 BEST-FRIES</span></h2>
-
-  <p>Freshness in Every Bite!</p>
-
-  <p>Webuye, Opposite Catholic Church</p>
-
-  <p>Phone: 0713122223</p>
-
   <p>© 2026 BEST-FRIES. All Rights Reserved.</p>
-
+  <p>Fresh • Crispy • Delicious</p>
 </footer>
 
-<!-- FLOATING WHATSAPP BUTTON -->
-
 <a class="whatsapp"
-   href="https://wa.me/254713122223?text=Hello%20BEST-FRIES,%20I%20want%20to%20order."
-   target="_blank"
-   rel="noopener">
-
+   href="https://wa.me/254713122223"
+   target="_blank">
    WhatsApp Order
-
 </a>
 
-<!-- AUTOMATIC SLIDESHOW SCRIPT -->
-
 <script>
+let currentSlide = 0;
 
 const slides = document.querySelectorAll(".slide");
 
-let currentSlide = 0;
+function showSlides() {
+  slides.forEach(slide => {
+    slide.classList.remove("active");
+  });
 
-function showNextSlide() {
+  currentSlide++;
 
-  slides[currentSlide].classList.remove("active");
-
-  currentSlide = (currentSlide + 1) % slides.length;
+  if (currentSlide >= slides.length) {
+    currentSlide = 0;
+  }
 
   slides[currentSlide].classList.add("active");
-
 }
 
-setInterval(showNextSlide, 4000);
-
+setInterval(showSlides, 4000);
 </script>
 
 </body>
