@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>BEST-FRIES | Webuye</title>
-<meta name="description" content="Visit BEST-FRIES in Webuye, opposite Catholic Church. Enjoy delicious fries and snacks.">
+<meta name="description" content="Visit BEST-FRIES in Webuye. Enjoy delicious, freshly prepared fries and snacks.">
 
 <style>
 * {
@@ -35,7 +35,7 @@ header h1 {
 }
 
 header p {
-  color: #fff;
+  color: white;
 }
 
 .hero {
@@ -54,14 +54,20 @@ header p {
   margin-bottom: 18px;
 }
 
+/* MAIN PHOTO - FULL IMAGE VISIBLE */
+
 .hero > img {
+  display: block;
   width: 100%;
   max-width: 850px;
-  height: 350px;
+  height: auto;
+  max-height: 500px;
   object-fit: contain;
-  background: #222;
+  object-position: center;
+  background: #111;
   border-radius: 12px;
   filter: brightness(0.48);
+  margin: auto;
 }
 
 .order-btn {
@@ -85,10 +91,13 @@ section h2 {
   margin-bottom: 20px;
 }
 
+/* FOOD SLIDESHOW */
+
 .slideshow {
+  width: 100%;
   max-width: 850px;
   margin: auto;
-  background: #222;
+  background: #111;
   border-radius: 12px;
   overflow: hidden;
 }
@@ -96,14 +105,19 @@ section h2 {
 .slide {
   display: none;
   width: 100%;
-  height: 350px;
+  height: auto;
+  max-height: 500px;
   object-fit: contain;
-  background: #222;
+  object-position: center;
+  background: #111;
+  margin: auto;
 }
 
 .slide.active {
   display: block;
 }
+
+/* MENU */
 
 .menu {
   display: grid;
@@ -133,6 +147,8 @@ section h2 {
   margin: 8px 0;
 }
 
+/* FOOTER */
+
 footer {
   background: #000;
   padding: 20px;
@@ -140,6 +156,8 @@ footer {
   border-top: 3px solid #ffcc00;
   color: #ccc;
 }
+
+/* WHATSAPP BUTTON */
 
 .whatsapp {
   position: fixed;
@@ -154,6 +172,8 @@ footer {
   z-index: 10;
 }
 
+/* MOBILE DISPLAY */
+
 @media (max-width: 600px) {
   header h1 {
     font-size: 27px;
@@ -165,7 +185,7 @@ footer {
 
   .hero > img,
   .slide {
-    height: 250px;
+    max-height: 400px;
   }
 }
 </style>
@@ -178,8 +198,11 @@ footer {
   <p>Fresh • Crispy • Delicious</p>
 </header>
 
+<!-- MAIN DISPLAY -->
+
 <section class="hero">
   <h2>Welcome to BEST-FRIES</h2>
+
   <p>Enjoy delicious, freshly prepared fries and snacks.</p>
 
   <img src="main.jpg" alt="BEST-FRIES main display">
@@ -193,24 +216,57 @@ footer {
   </a>
 </section>
 
+<!-- FOOD GALLERY -->
+
 <section>
   <h2>Our Food Gallery</h2>
 
   <div class="slideshow">
 
-    <img class="slide active" src="food1.jpg" alt="BEST-FRIES food 1">
-    <img class="slide" src="food2.jpg" alt="BEST-FRIES food 2">
-    <img class="slide" src="food3.jpg" alt="BEST-FRIES food 3">
-    <img class="slide" src="food4.jpg" alt="BEST-FRIES food 4">
-    <img class="slide" src="food5.jpg" alt="BEST-FRIES food 5">
-    <img class="slide" src="food6.jpg" alt="BEST-FRIES food 6">
-    <img class="slide" src="food7.jpg" alt="BEST-FRIES food 7">
-    <img class="slide" src="food8.jpg" alt="BEST-FRIES food 8">
-    <img class="slide" src="food9.jpg" alt="BEST-FRIES food 9">
-    <img class="slide" src="main.jpg" alt="BEST-FRIES main food">
+    <img class="slide active"
+         src="food1.jpg"
+         alt="BEST-FRIES food 1">
+
+    <img class="slide"
+         src="food2.jpg"
+         alt="BEST-FRIES food 2">
+
+    <img class="slide"
+         src="food3.jpg"
+         alt="BEST-FRIES food 3">
+
+    <img class="slide"
+         src="food4.jpg"
+         alt="BEST-FRIES food 4">
+
+    <img class="slide"
+         src="food5.jpg"
+         alt="BEST-FRIES food 5">
+
+    <img class="slide"
+         src="food6.jpg"
+         alt="BEST-FRIES food 6">
+
+    <img class="slide"
+         src="food7.jpg"
+         alt="BEST-FRIES food 7">
+
+    <img class="slide"
+         src="food8.jpg"
+         alt="BEST-FRIES food 8">
+
+    <img class="slide"
+         src="food9.jpg"
+         alt="BEST-FRIES food 9">
+
+    <img class="slide"
+         src="main.jpg"
+         alt="BEST-FRIES main food">
 
   </div>
 </section>
+
+<!-- MENU -->
 
 <section>
   <h2>Our Menu</h2>
@@ -235,6 +291,8 @@ footer {
   </div>
 </section>
 
+<!-- ABOUT -->
+
 <section class="about">
   <h2>About BEST-FRIES</h2>
 
@@ -245,11 +303,20 @@ footer {
   </p>
 </section>
 
+<!-- CONTACT -->
+
 <section class="contact">
   <h2>Contact & Orders</h2>
 
-  <p><strong>Location:</strong> Webuye, opposite Catholic Church</p>
-  <p><strong>Phone:</strong> 0713122223</p>
+  <p>
+    <strong>Location:</strong>
+    Webuye, opposite Catholic Church
+  </p>
+
+  <p>
+    <strong>Phone:</strong>
+    0713122223
+  </p>
 
   <a class="order-btn"
      href="https://wa.me/254713122223"
@@ -258,10 +325,14 @@ footer {
   </a>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
   <p>© 2026 BEST-FRIES. All Rights Reserved.</p>
   <p>Fresh • Crispy • Delicious</p>
 </footer>
+
+<!-- FLOATING WHATSAPP -->
 
 <a class="whatsapp"
    href="https://wa.me/254713122223"
@@ -269,12 +340,15 @@ footer {
    WhatsApp Order
 </a>
 
+<!-- AUTOMATIC SLIDESHOW -->
+
 <script>
 let currentSlide = 0;
 
 const slides = document.querySelectorAll(".slide");
 
 function showSlides() {
+
   slides.forEach(slide => {
     slide.classList.remove("active");
   });
